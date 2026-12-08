@@ -109,13 +109,8 @@ title: "Schedule"
 <td style="background: #000000;"></td>
 </tr>
 <tr>
-<th scope="row" style="background: #FEDBC2;">16:00–16:30</th>
-<td rowspan="2" style="background: #C6D9DC;">Welcome reception (tentative)</td>
-<td style="background: #ffffff;"></td>
-<td style="background: #ffffff;"></td>
-</tr>
-<tr>
-<th scope="row" style="background: #FFEDE2;">16:30–17:00</th>
+<th scope="row" style="background: #FEDBC2;">18:30</th>
+<td style="background: #C6D9DC;">Welcome reception<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Cantina%20Azul%2C%20R.%20Para%C3%ADba%2C%201075%20-%20Savassi%2C%20Belo%20Horizonte%20-%20MG%2C%2030130-145">Cantina Azul</a></td>
 <td style="background: #ffffff;"></td>
 <td style="background: #ffffff;"></td>
 </tr>
