@@ -3,7 +3,7 @@ preposition: ''
 description: >-
   Join us for the 2nd Latin American Music Information Retrieval (LAMIR) workshop, from December 15 to 17, 2026, in Belo Horizonte.
 
-baseurl: "/" # the subpath of your site, e.g. /blog
+baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://lamir-workshop.github.io" # the base hostname & protocol for your site, e.g. https://example.com
 
 # Build settings
