@@ -15,12 +15,19 @@ The trip to UFMG generally goes against the main flow of traffic: out of downtow
 
 For a one-way trip, budget **R$30–50 per car** for an Uber (roughly US$5–10); the fare varies with demand and your pickup point. A [standard city bus fare](https://prefeitura.pbh.gov.br/sumob/onibus/tarifas-e-integracoes) is **R$6.25 per person** (about US$1).
 
-Hotel options include:
+### LAMIR discounts in Savassi {#hotel-discounts}
+
+LAMIR 2026 attendees can book discounted stays in Savassi from **December 13–20, 2026**. Both hotels are at R. Paulo Simoni, 20, Savassi, Belo Horizonte, MG 30330-190.
+
+- [ibis budget Savassi](https://all.accor.com/hotel/8750/index.en.shtml) — **15% off** the rate at booking. [Email reservations](mailto:H8750-RE@accor.com).
+- [Novotel BH Savassi](https://all.accor.com/hotel/8754/index.en.shtml) — **20% off** the rate at booking. [Email reservations](mailto:H8754-RE@accor.com).
+
+Email the hotel with your full name, stay dates, room type, and event name **Lamir 2026(UFMG)**.
+
+Other hotel options include:
 
 - [Royal Boutique Savassi / Royal Collection Savassi](https://royalhoteis.com.br/royal-collection-savassi/) — one block from Praça da Liberdade, convenient for its museums and cultural spaces.
 - [ibis Belo Horizonte Savassi](https://all.accor.com/hotel/7021/index.en.shtml) — a base for exploring Savassi's restaurants and bars.
-- [Novotel BH Savassi](https://all.accor.com/hotel/8754/index.en.shtml) — on Avenida do Contorno, in the Savassi area.
-- [ibis budget BH Savassi](https://all.accor.com/hotel/8750/index.en.shtml) — a budget-oriented option for staying in the Savassi area.
 - [Radisson Blu Belo Horizonte, Savassi](https://www.choicehotels.com/pt-br/brazil/belo-horizonte/radisson-blu-hotels/br154) — an upscale option near Pátio Savassi shopping mall and the neighborhood's restaurants.
 - [Royal Golden Savassi](https://royalhoteis.com.br/royal-golden-savassi/) — an option with a swimming pool, sauna, and gym for relaxing between workshop sessions.
 
