@@ -45,8 +45,6 @@ Belo Horizonte’s technology sector is known locally as San Pedro Valley. The c
 - [Parque Municipal Américo Renné Giannetti](https://prefeitura.pbh.gov.br/fundacao-de-parques-e-zoobotanica/informacoes/parques/parque-municipal-americo-renne-giannetti) — A historic urban park in the city center.
 - [Praça do Papa](https://prefeitura.pbh.gov.br/praca-do-papa) — A public square with panoramic views of Belo Horizonte.
 
-Attractions adapted from the [AIIDE 2026 travel guide](https://sites.google.com/view/aiide2026/travel-and-accommodations).
-
 ## Music and culture {#music-and-culture}
 
 BH offers a lively cultural landscape, featuring numerous musical genres, from jazz and samba to rock and hip-hop. The city is historically significant in Brazilian music, home to legendary artists and groups like Clube da Esquina, Milton Nascimento, and Sepultura. It also boasts Brazil's largest hip hop battle event, Duelo de MCs, highlighting the city’s active contemporary musical culture.
