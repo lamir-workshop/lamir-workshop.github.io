@@ -18,13 +18,25 @@ scientific_program_committee:
   - name: Carlos Eduardo Cancino-Chacón
     org: Johannes Kepler University Linz (JKU)
     logo: carlos.jpg
-logistics_committee:
-  - name: Giovana Morais
-    org: New York University (NYU)
-    logo: giovana.jpg
+student_volunteers:
   - name: Thiago Martin Poppe
     org: Universidade Federal de Minas Gerais (UFMG)
     logo: thiago.jpeg
+  - name: Ícaro Caniçali
+    logo: icaro_canicali.jpg
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: João Santana
+    logo: joao_santana.jpeg
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Larissa Dolabella
+    logo: larissa_dolabella.png
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Gabriel Guimarães
+    logo: gabriel_guimaraes.jpeg
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Igor Varejão
+    logo: igor_varejao.jpeg
+    org: Universidade Federal de Minas Gerais (UFMG)
 local_and_music_committee:
   - name: Frederico Pedrosa
     org: Universidade Federal de Minas Gerais (UFMG)
