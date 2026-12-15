@@ -37,6 +37,15 @@ student_volunteers:
   - name: Igor Varejão
     logo: igor_varejao.jpeg
     org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Fernando Tonnuci
+    logo: fernando_tonucci.jpeg
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Ana Clara
+    logo: ana.jpeg
+    org: Universidade Federal de Minas Gerais (UFMG)
+  - name: Pedro Henrique
+    logo: pedro_henrique.jpg
+    org: Universidade Federal de Minas Gerais (UFMG)
 local_and_music_committee:
   - name: Frederico Pedrosa
     org: Universidade Federal de Minas Gerais (UFMG)
