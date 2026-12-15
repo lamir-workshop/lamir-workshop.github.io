@@ -126,14 +126,10 @@ conference:
         relative_url: /previous/
 
   info_bars:
-    - title: Registration is open!
-      color: secondary
-      main_only: true
-      text: Registration for LAMIR 2026 is now open. [Register on Even3](https://www.even3.com.br/2nd-latin-american-music-information-retrieval-lamir-brl-806824).
-    - title: Escola de Verão para Estudantes Locais!
+    - title: Join us on Slack!
       color: info
       main_only: true
-      text: No dia 14 de dezembro, teremos uma Escola de Recuperação de Informação Musical (MIR) voltada a estudantes. [Material da Escola](https://thiagopoppe.github.io/mosaic-summer-school-2026/).
+      text: Slack will be our main platform for staying connected both during and after the workshop. Join using the link [here](https://join.slack.com/t/lamirworkshop/shared_invite/zt-2w6w045nk-Nh4Gce13SW4tA7TaV27KfA).
 
   sponsors:
     sponsors:
